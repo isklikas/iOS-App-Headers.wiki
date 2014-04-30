@@ -1,5 +1,7 @@
 Welcome to the iOS App Headers wiki!
 
-The purpose of this repository is to centralise the headers for many iOS Apps, with the purpose of tweak making (or pure interest for some of you). Any commits and pull requests for new apps are welcome! I hope this repository expands to include more and more apps, so that it becomes a central spot for our community!
+The purpose of this repository is to centralise the headers for iOS app, with the aim of using them in tweak making (or even for personal interests). More apps will be added as the time passes and I'm welcome to pull requests for any apps. Hopefully, as time progresses, this repository will consist of a large selection of iOS apps.
 
-All classes dumped with [weak_classdump](https://github.com/limneos/weak_classdump) by [limneos](https://github.com/limneos).
+Happy coding to the community!
+
+All dumping done thanks to [weak_classdump](https://github.com/limneos/weak_classdump) by [limneos](https://github.com/limneos).
