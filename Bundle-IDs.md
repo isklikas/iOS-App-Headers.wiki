@@ -2,3 +2,4 @@
 2. Vine: "com.vine.iphone"
 3. Instagram: "com.burbn.instagram"
 4. LINE: "jp.naver.line"
+5. MobilePhone "com.apple.mobilephone"
