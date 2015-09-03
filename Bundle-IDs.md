@@ -4,3 +4,4 @@
 4. LINE: "jp.naver.line"
 5. MobilePhone: "com.apple.mobilephone"
 6. Preferences: "com.apple.Preferences"
+7. Cosmote: "com.cosmote.cosmoApp12"
